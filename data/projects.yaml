@@ -1,5 +1,5 @@
 # Project entries — rendered by layouts/partials/projects.html
-- title: "Ego-Curation"
+- title: "EgoCuration"
   tags: ["Computer Vision", "Deep Learning", "World Models"]
   tech: "Python, PyTorch, V-JEPA, Ego4D"
   external_link: "https://github.com/Silicosphere/Ego-Curation.git"
