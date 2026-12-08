@@ -13,7 +13,7 @@
   external_link: "https://github.com/SaifMohammed22/RobustNet.git"
   code_link: "https://github.com/SaifMohammed22/RobustNet.git"
   image: "/images/resnet.png"
-  body: "Implemented a ResNet from scratch using best-practice training techniques, then integrated conformal prediction at inference to output a prediction set rather than a single label—for more robust and trustworthy predictions."
+  body: "Implemented a ResNet from scratch using best-practice training techniques, then integrated conformal prediction at inference to output prediction sets with a statistical coverage guarantee rather than a single label."
 
 - title: "Seq2Seq Model from Scratch"
   tags: ["Deep Learning", "NLP", "Python"]

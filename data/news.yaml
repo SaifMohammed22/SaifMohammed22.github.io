@@ -9,7 +9,7 @@
   body: "Joined [IEEE EMBS CUSB](https://edu.ieee.org/eg-cu-embs/) as Head of the AI committee."
 
 - date_label: "[2025.07]"
-  body: "Started my R&D AI internship at [Siemens EDA](https://www.siemens.com/en-us/company/electronic-design-automation/), building LLM-assisted features."
+  body: "Started my R&D AI internship at [Siemens DISW](https://www.siemens.com/en-us/company/electronic-design-automation/), building LLM-assisted features."
 
 - date_label: "[2025.05]"
   body: "My Keras OpenVINO contribution adding `numpy.dot` support was merged upstream."

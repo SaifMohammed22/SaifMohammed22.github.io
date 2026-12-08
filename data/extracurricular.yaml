@@ -1,0 +1,19 @@
+# Extracurricular entries — rendered by layouts/partials/extracurricular.html
+- title: "Head of AI Committee"
+  company: "IEEE EMBS CUSB"
+  period: "Nov 2025 – Oct 2026"
+  image: "/images/ieee_embs_cusb.png"
+  body: ""
+
+- title: "Autonomous Team Member"
+  company: "Cairo University Racing Team - Formula Student"
+  company_url: "https://www.linkedin.com/company/cairo-university-racing-team-formula-student/"
+  period: "Sep 2024 – Jul 2025"
+  image: "/images/cairo_uni_racing_team_formula_student_logo.svg"
+  body: ""
+
+- title: "English Instructor"
+  company: "CUFE in English"
+  period: "Jul 2023 – Nov 2023"
+  image: "/images/cufe_in_english.png"
+  body: ""
