@@ -7,6 +7,14 @@
   image: "/images/ego4d.png"
   body: "Building a pipeline that curates egocentric video datasets (e.g., Ego4D) using V-JEPA 2.1 prediction error to surface the most surprising segments of each video."
 
+- title: "LabeLess"
+  tags: ["Computer Vision", "Deep Learning", "Self-Supervised Learning"]
+  tech: "Python, PyTorch, ViT, Masked Autoencoders, CIFAR-10"
+  external_link: "https://github.com/SaifMohammed22/LabeLess"
+  code_link: "https://github.com/SaifMohammed22/LabeLess"
+  image: "/images/labeless.png"
+  body: "Team project on label-efficient classification: pretrained a ViT-Tiny Masked Autoencoder on unlabeled CIFAR-10, then fine-tuned with 1%, 10% and 100% of the labels. With only 1% of labels, MAE pretraining reached 64.5% accuracy vs. 32.6% from scratch."
+
 - title: "RobustNet"
   tags: ["Deep Learning", "Computer Vision", "PyTorch"]
   tech: "Python, PyTorch, ResNet, Conformal Prediction"
